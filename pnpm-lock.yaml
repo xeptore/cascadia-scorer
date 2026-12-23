@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       bits-ui:
-        specifier: ^2.24.2
-        version: 2.24.2(@internationalized/date@3.12.4)(svelte@5.62.0)
+        specifier: ^2.24.3
+        version: 2.24.3(@internationalized/date@3.12.4)(svelte@5.62.0)
     devDependencies:
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.3
@@ -1226,8 +1226,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  bits-ui@2.24.2:
-    resolution: {integrity: sha512-vevgYZWHuhFCjAgvQS5KFL8OHIMzixTZDXFDp5p+abnZH+MfryjEZ5b9LH6/nizIkr9InOGt8yO50kIqv44oqA==}
+  bits-ui@2.24.3:
+    resolution: {integrity: sha512-ReLM8/TJfwDP5fRc0Jtv1BHFSHfVWfGKWeEWEDIGTehneFFN0KH9VmE0nBJic4TeYRykqulGI4Y6ZFbNjgoZRg==}
     engines: {node: '>=20'}
     peerDependencies:
       '@internationalized/date': ^3.8.1
@@ -3553,7 +3553,7 @@ snapshots:
 
   baseline-browser-mapping@2.11.27: {}
 
-  bits-ui@2.24.2(@internationalized/date@3.12.4)(svelte@5.62.0):
+  bits-ui@2.24.3(@internationalized/date@3.12.4)(svelte@5.62.0):
     dependencies:
       '@floating-ui/core': 1.8.0
       '@floating-ui/dom': 1.8.0
